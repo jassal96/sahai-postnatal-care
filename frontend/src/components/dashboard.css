@@ -1,0 +1,64 @@
+:root { --bg:#f4f7f6; --ink:#183933; --teal:#096458; --line:#dbe5e1; --card:white; --muted:#536d67; --bg-2:#e2eeea; --shadow:0 2px 5px #20433908; }
+.mast,.brand,.connected,.sign-out,.board-title,.tools { display:flex;align-items:center;gap:12px }
+.mast { flex-wrap:wrap;padding:4px 0 18px;margin-bottom:24px;border-bottom:1px solid var(--line);font-size:13px }
+.brand { text-decoration:none; font-weight:800;font-size:23px;letter-spacing:-1px;gap:9px;margin-right:auto }
+.connected {gap:6px}
+.connected:before,.severity:before { content:'';width:7px;height:7px;border-radius:50%;background:#299674 }
+.worker { padding-left:16px;border-left:1px solid #c3d4cf;font-weight:600;overflow-wrap:anywhere }
+.sign-out,.tools input,.tools select {font:inherit;background:white;border:1px solid #c9d9d4;color:var(--ink);border-radius:8px;padding:9px 14px;min-height:38px}
+.sign-out:hover,.record:hover {background:#eff8f5}
+:focus-visible { outline:3px solid #0d9580;outline-offset:2px }
+.board { max-width:1080px; padding:22px 28px 56px }
+.board-title { justify-content:space-between;margin:34px 0 26px }
+.eyebrow {font-size:11px;font-weight:700;color:var(--teal);letter-spacing:.13em;text-transform:uppercase}
+.board-title h1 {font-size:36px;letter-spacing:-1.4px;line-height:1.18;margin:9px 0}
+.board-title p {margin:0;font-size:14px;color:var(--muted)}
+.board-title .btn {text-decoration:none;width:auto;border-radius:10px;min-height:46px;font-size:14px;padding:8px 20px}
+.board-title .btn:hover {background:#084b43}
+.board-title .btn span {font-size:21px}
+.metrics,.records {border:1px solid var(--line);border-radius:16px;background:white;box-shadow:var(--shadow)}
+.metrics {display:grid;grid-template-columns:repeat(4,1fr);padding:22px 0;margin-bottom:24px}
+.metrics div {padding:0 24px;border-left:1px solid var(--line)}
+.metrics div:first-child {border:0}
+.metrics dt {color:var(--muted);font-weight:550;font-size:14px}
+.metrics dd {font-size:32px;font-weight:650;margin:5px 0 0;line-height:1.15;font-variant-numeric:tabular-nums}
+.metrics div:nth-child(2) dd {color:#ae4138}
+.metrics div:nth-child(3) dd {color:#9c5c11}
+.tools {padding:18px 24px;font-size:13px}
+.tools h2 {margin:0 auto 0 0;font-size:19px}
+.tools small {background:#e9f3f0;color:var(--teal);font-size:12px;padding:3px 8px;border-radius:6px;margin-left:5px}
+.tools input {width:220px}
+.tools select {width:auto}
+.case-line {display:grid;grid-template-columns:1.3fr 1fr 1fr 1.1fr 14px;gap:12px;align-items:center;padding:14px 24px;border-top:1px solid #e5ede9;overflow-wrap:anywhere}
+.headings {background:#f6f9f8;color:var(--muted);font-size:12px;font-weight:650;padding-block:11px}
+.record {font-size:14px;text-decoration:none;color:var(--ink)}
+.record small {display:block;color:var(--muted);font-size:12px;margin-top:4px}
+.record:last-child {border-radius:0 0 16px 16px}
+.record .next {font-size:22px;color:var(--muted)}
+.severity {display:inline-flex;align-items:center;gap:6px;font-weight:600;font-size:12px;border-radius:12px;padding:4px 10px;background:#edf1f3;color:#526270}
+.severity:before {background:currentColor}
+.severity.high {background:#fcebea;color:#a42a29}
+.severity.mid {background:#fff3d9;color:#88530a}
+.severity.low {background:#def4ec;color:#12654b}
+.empty {padding:22px;text-align:center;font-size:14px}
+.board .muted,.board details {margin-top:18px;font-size:13px}
+summary {cursor:pointer}
+@media(max-width:740px) {
+  .board {padding:14px 16px 34px}
+  .worker {order:4;width:100%;border:none;padding:0;color:var(--muted)}
+  .board-title {align-items:stretch;flex-direction:column;margin:20px 0}
+  .board-title h1 {font-size:29px}
+  .metrics {grid-template-columns:1fr 1fr;padding:16px 0;row-gap:19px;margin-bottom:16px}
+  .metrics div {padding:0 15px}
+  .metrics dt {font-size:12px}
+  .metrics dd {font-size:25px}
+  .metrics div:nth-child(3) {border:0}
+  .tools {flex-wrap:wrap;padding:14px;gap:8px}
+  .tools h2 {width:100%}
+  .tools input {width:0;flex:1;min-width:85px}
+  .tools input,.tools select {padding:8px 6px}
+  .headings,.record .next {display:none}
+  .record {grid-template-columns:1fr auto;padding:15px;gap:10px;font-size:13px}
+  .record div:nth-child(even) {text-align:right}
+  .record .escalation:before {content:"Escalation · ";color:var(--muted)}
+}

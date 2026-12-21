@@ -1,0 +1,5 @@
+-r requirements-core.txt
+xgboost==2.1.1
+shap==0.46.0
+# Optional Whisper support requires a separate ffmpeg installation.
+# openai-whisper==20231117
